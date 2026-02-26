@@ -1,0 +1,92 @@
+{
+  "doors": [
+    {
+      "id": 1
+    },
+    {
+      "id": 2
+    },
+    {
+      "id": 3
+    },
+    {
+      "id": 4
+    }
+  ],
+  "loads": [
+    {
+      "load_id": 1234,
+      "trailer": "53' ABC",
+      "carrier": "CarrierX",
+      "customer": "CustA",
+      "priority": "High",
+      "appt_time": "2026-02-26T08:30:00",
+      "status": "Loading",
+      "door_assigned": 1,
+      "door_in_time": "2026-02-26T08:10:00",
+      "loading_start_time": "2026-02-26T08:20:00",
+      "last_change_time": "2026-02-26T08:20:00",
+      "planned_minutes": 45,
+      "shift": "A",
+      "ontime": true
+    },
+    {
+      "load_id": 1240,
+      "trailer": "53' XYZ",
+      "carrier": "CarrierY",
+      "customer": "CustB",
+      "priority": "Normal",
+      "appt_time": "2026-02-26T09:00:00",
+      "status": "At Door",
+      "door_assigned": 1,
+      "door_in_time": "2026-02-26T08:50:00",
+      "last_change_time": "2026-02-26T08:50:00",
+      "planned_minutes": 45,
+      "shift": "A",
+      "ontime": true
+    },
+    {
+      "load_id": 1229,
+      "trailer": "48' JIT",
+      "carrier": "CarrierZ",
+      "customer": "CustC",
+      "priority": "Normal",
+      "appt_time": "2026-02-26T08:00:00",
+      "status": "Sealed",
+      "door_assigned": 2,
+      "door_in_time": "2026-02-26T07:40:00",
+      "seal_time": "2026-02-26T08:25:00",
+      "last_change_time": "2026-02-26T08:25:00",
+      "planned_minutes": 60,
+      "shift": "A",
+      "ontime": false
+    },
+    {
+      "load_id": 1231,
+      "trailer": "53' QRS",
+      "carrier": "CarrierQ",
+      "customer": "CustD",
+      "priority": "High",
+      "appt_time": "2026-02-26T07:15:00",
+      "status": "Gate In",
+      "gate_in_time": "2026-02-26T07:05:00",
+      "last_change_time": "2026-02-26T07:05:00",
+      "planned_minutes": 30,
+      "shift": "A",
+      "ontime": false
+    },
+    {
+      "load_id": 1247,
+      "trailer": "53' QRS",
+      "carrier": "CarrierQ",
+      "customer": "CustE",
+      "priority": "Normal",
+      "appt_time": "2026-02-26T09:45:00",
+      "status": "Not Arrived",
+      "last_change_time": "2026-02-26T06:00:00",
+      "planned_minutes": 45,
+      "shift": "B",
+      "ontime": true
+    }
+  ]
+}
